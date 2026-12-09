@@ -1,0 +1,24 @@
+# game data and everything made from it (never in this repository)
+extracted/
+gen/
+Sewer-Shark_3DO_EN/
+*.bin
+*.cue
+*.iso
+*.img
+*.zip
+re/
+gfy/
+dist/
+dump*/
+difftest_tmp/
+# build output and logs
+build/
+build_trace/
+installer/Output/
+*.o
+*.exe
+*.dll
+*.log
+extract_list.txt
+PORT_NOTES.md
