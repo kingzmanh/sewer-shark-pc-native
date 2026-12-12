@@ -17,8 +17,6 @@ Run `Sewer-Shark-PC-Native-Setup.exe` and pick your own copy of the game: the **
 
 Setup has the game build its folder from the disc: `game.img` (the disc's own program, made ready to run) and `sewershark.bin` (a copy of the disc, about 780 MB, so the original image is never needed again). It then puts a **Sewer Shark** shortcut on the desktop.
 
-Without the installer: start `SewerShark.exe`; on first start it asks for your disc image and builds the same folder. `SewerShark.exe --import FILE [FOLDER]` does the same step from the command line.
-
 The installer is built with Inno Setup: `./build.sh`, then `ISCC installer\sewershark.iss`.
 
 ## Play
